@@ -62,3 +62,6 @@ export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 alias sem=/usr/local/bin/sem
+
+# Add passphrase to SSH token
+ssh-add --apple-use-keychain ~/.ssh/id_ecdsa_gh
