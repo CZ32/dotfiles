@@ -1,20 +1,122 @@
 {
-  "enabledPlugins": {
-    "ruby-lsp@claude-plugins-official": true,
-    "skill-creator@claude-plugins-official": true,
-    "plugin-dev@claude-plugins-official": true,
-    "typescript-lsp@claude-plugins-official": true,
-    "mattpocock-skills@claude-plugins-official": true,
-    "cz-skills@cz-marketplace": true
+  "enabledPlugins" : {
+    "cz-skills@cz-marketplace" : true,
+    "mattpocock-skills@claude-plugins-official" : true,
+    "plugin-dev@claude-plugins-official" : true,
+    "ruby-lsp@claude-plugins-official" : true,
+    "skill-creator@claude-plugins-official" : true,
+    "typescript-lsp@claude-plugins-official" : true
   },
-  "extraKnownMarketplaces": {
-    "cz-marketplace": {
-      "source": {
-        "source": "directory",
-        "path": "/Users/cengiz.ziyaeddin/.dotfiles"
+  "extraKnownMarketplaces" : {
+    "cz-marketplace" : {
+      "source" : {
+        "path" : "\/Users\/cengiz.ziyaeddin\/.dotfiles",
+        "source" : "directory"
       }
     }
   },
-  "outputStyle": "Plain Technical English",
-  "theme": "dark"
+  "hooks" : {
+    "Notification" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ],
+    "PermissionRequest" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ],
+    "PostToolUse" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ],
+    "PreToolUse" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ],
+    "SessionEnd" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ],
+    "SessionStart" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ],
+    "Stop" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ],
+    "StopFailure" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ],
+    "SubagentStop" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit" : [
+      {
+        "hooks" : [
+          {
+            "command" : "\"\/Users\/cengiz\/.config\/iterm2\/it2\" handle-agent-hook",
+            "type" : "command"
+          }
+        ]
+      }
+    ]
+  },
+  "outputStyle" : "Plain Technical English",
+  "theme" : "auto"
 }

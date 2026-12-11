@@ -1,7 +1,6 @@
 ## PATHS
 export PROJECTS_HOME=${HOME}/projects
 export PATH=/opt/homebrew/bin:$PATH
-export PATH="$HOME/.rbenv/bin:$PATH"
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
@@ -11,10 +10,6 @@ FPATH=~/.rbenv/completions:"$FPATH"
 
 autoload -U compinit
 compinit
-
-# Initalize services
-## Start rbenv
-eval "$(rbenv init -)"
 
 ### Start SSH agent if not already running
 # if [ -z "$SSH_AUTH_SOCK" ]; then
@@ -30,7 +25,7 @@ eval "$(rbenv init -)"
 # fi
 
 ## SCRIPTS
-source ~/.zshrc_work
+# source ~/.zshrc_work
 source ~/.oh-my-zsh-config.sh
 source ~/navigation_functions.sh
 
@@ -67,3 +62,6 @@ export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 alias sem=/usr/local/bin/sem
+
+# Add passphrase to SSH token
+ssh-add --apple-use-keychain ~/.ssh/id_ecdsa_gh
