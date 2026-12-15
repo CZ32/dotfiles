@@ -64,4 +64,4 @@ export PATH="$HOME/.local/bin:$PATH"
 alias sem=/usr/local/bin/sem
 
 # Add passphrase to SSH token
-ssh-add --apple-use-keychain ~/.ssh/id_ecdsa_gh
+# ssh-add --apple-use-keychain ~/.ssh/id_ecdsa_gh ## Personal Laptop setup
